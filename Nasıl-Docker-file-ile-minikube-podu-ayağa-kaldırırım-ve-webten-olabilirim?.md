@@ -217,7 +217,10 @@ spec:
 ```
 
 `kubectl apply -f service.yaml` service'i kubernetes'e tanıtmak için kullanılır.
+
 `kubectl get services` service'sin başarılı şekilde oluştuğu kontrol edilir.
+
 `minikube service hello-world-service` Bu komut, Minikube’un servis URL’sini otomatik olarak açacaktır.
 http://192.168.49.2:30007
+
 http://127.0.0.1:51321
